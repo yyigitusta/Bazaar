@@ -1,0 +1,6 @@
+@BazaarApi_HostAddress = http://localhost:5234
+
+GET {{BazaarApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

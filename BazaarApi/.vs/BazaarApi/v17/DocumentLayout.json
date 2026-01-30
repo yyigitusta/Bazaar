@@ -1,0 +1,143 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\yigit\\Desktop\\Bazaar\\BazaarApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8999F567-FC9A-4DDE-9159-3FABEFD23E51}|BazaarApi\\BazaarApi.csproj|c:\\users\\yigit\\desktop\\bazaar\\bazaarapi\\bazaarapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8999F567-FC9A-4DDE-9159-3FABEFD23E51}|BazaarApi\\BazaarApi.csproj|solutionrelative:bazaarapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8999F567-FC9A-4DDE-9159-3FABEFD23E51}|BazaarApi\\BazaarApi.csproj|c:\\users\\yigit\\desktop\\bazaar\\bazaarapi\\bazaarapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8999F567-FC9A-4DDE-9159-3FABEFD23E51}|BazaarApi\\BazaarApi.csproj|solutionrelative:bazaarapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8999F567-FC9A-4DDE-9159-3FABEFD23E51}|BazaarApi\\BazaarApi.csproj|c:\\users\\yigit\\desktop\\bazaar\\bazaarapi\\bazaarapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8999F567-FC9A-4DDE-9159-3FABEFD23E51}|BazaarApi\\BazaarApi.csproj|solutionrelative:bazaarapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8999F567-FC9A-4DDE-9159-3FABEFD23E51}|BazaarApi\\BazaarApi.csproj|c:\\users\\yigit\\desktop\\bazaar\\bazaarapi\\bazaarapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8999F567-FC9A-4DDE-9159-3FABEFD23E51}|BazaarApi\\BazaarApi.csproj|solutionrelative:bazaarapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8999F567-FC9A-4DDE-9159-3FABEFD23E51}|BazaarApi\\BazaarApi.csproj|c:\\users\\yigit\\desktop\\bazaar\\bazaarapi\\bazaarapi\\bazaarapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{8999F567-FC9A-4DDE-9159-3FABEFD23E51}|BazaarApi\\BazaarApi.csproj|solutionrelative:bazaarapi\\bazaarapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8999F567-FC9A-4DDE-9159-3FABEFD23E51}|BazaarApi\\BazaarApi.csproj|c:\\users\\yigit\\desktop\\bazaar\\bazaarapi\\bazaarapi\\data\\bazaarcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8999F567-FC9A-4DDE-9159-3FABEFD23E51}|BazaarApi\\BazaarApi.csproj|solutionrelative:bazaarapi\\data\\bazaarcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\yigit\\Desktop\\Bazaar\\BazaarApi\\BazaarApi\\Migrations\\20260129233938_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BazaarApi\\Migrations\\20260129233938_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BazaarApi",
+              "DocumentMoniker": "C:\\Users\\yigit\\Desktop\\Bazaar\\BazaarApi\\BazaarApi\\BazaarApi.csproj",
+              "RelativeDocumentMoniker": "BazaarApi\\BazaarApi.csproj",
+              "ToolTip": "C:\\Users\\yigit\\Desktop\\Bazaar\\BazaarApi\\BazaarApi\\BazaarApi.csproj",
+              "RelativeToolTip": "BazaarApi\\BazaarApi.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-30T01:27:19.082Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\yigit\\Desktop\\Bazaar\\BazaarApi\\BazaarApi\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "BazaarApi\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\yigit\\Desktop\\Bazaar\\BazaarApi\\BazaarApi\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "BazaarApi\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAwwEYAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T00:59:35.335Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "20260129233938_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\yigit\\Desktop\\Bazaar\\BazaarApi\\BazaarApi\\Migrations\\20260129233938_InitialCreate.cs",
+              "RelativeDocumentMoniker": "BazaarApi\\Migrations\\20260129233938_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\yigit\\Desktop\\Bazaar\\BazaarApi\\BazaarApi\\Migrations\\20260129233938_InitialCreate.cs",
+              "RelativeToolTip": "BazaarApi\\Migrations\\20260129233938_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T23:39:38.653Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\yigit\\Desktop\\Bazaar\\BazaarApi\\BazaarApi\\appsettings.json",
+              "RelativeDocumentMoniker": "BazaarApi\\appsettings.json",
+              "ToolTip": "C:\\Users\\yigit\\Desktop\\Bazaar\\BazaarApi\\BazaarApi\\appsettings.json",
+              "RelativeToolTip": "BazaarApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-29T23:30:46.063Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BazaarContext.cs",
+              "DocumentMoniker": "C:\\Users\\yigit\\Desktop\\Bazaar\\BazaarApi\\BazaarApi\\Data\\BazaarContext.cs",
+              "RelativeDocumentMoniker": "BazaarApi\\Data\\BazaarContext.cs",
+              "ToolTip": "C:\\Users\\yigit\\Desktop\\Bazaar\\BazaarApi\\BazaarApi\\Data\\BazaarContext.cs",
+              "RelativeToolTip": "BazaarApi\\Data\\BazaarContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T23:28:58.67Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\yigit\\Desktop\\Bazaar\\BazaarApi\\BazaarApi\\Models\\User.cs",
+              "RelativeDocumentMoniker": "BazaarApi\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\yigit\\Desktop\\Bazaar\\BazaarApi\\BazaarApi\\Models\\User.cs",
+              "RelativeToolTip": "BazaarApi\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T23:25:47.62Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\yigit\\Desktop\\Bazaar\\BazaarApi\\BazaarApi\\Program.cs",
+              "RelativeDocumentMoniker": "BazaarApi\\Program.cs",
+              "ToolTip": "C:\\Users\\yigit\\Desktop\\Bazaar\\BazaarApi\\BazaarApi\\Program.cs",
+              "RelativeToolTip": "BazaarApi\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABsAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T23:12:39.983Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

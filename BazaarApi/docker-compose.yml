@@ -1,0 +1,19 @@
+version: '3.8'
+
+services:
+  postgres:
+    image: postgres:16
+    container_name: bazaar_db
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: 12345
+      POSTGRES_DB: BazaarDb
+    ports:
+      - "5435:5432"
+    # volumes satırını SİLDİM. Artık hafızası yok. Tertemiz doğacak.
+
+  redis:
+    image: redis:latest
+    container_name: bazaar_redis
+    ports:
+      - "6379:6379"
