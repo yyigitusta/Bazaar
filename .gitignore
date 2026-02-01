@@ -1,0 +1,15 @@
+# Visual Studio Çöpleri
+.vs/
+bin/
+obj/
+*.user
+*.suo
+
+# Node (React) Çöpleri
+node_modules/
+dist/
+.env
+
+# Diğer
+.DS_Store
+Thumbs.db

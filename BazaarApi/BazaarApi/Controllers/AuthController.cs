@@ -35,21 +35,43 @@ namespace BazaarApi.Controllers
             {
                 Name = username,
                 Email = email,
-                PasswordHash = password
+                PasswordHash = password,
+                Role = "Customer"
             };
             _context.Users.Add(user);
             await _context.SaveChangesAsync();
             return Ok(user);
         }
-
-        [HttpPost("Login")]
-        public async Task<ActionResult<string>> Login(string email, string password)
+        [HttpPost("make-admin")]
+        public async Task<ActionResult> MakeAdmin(string email)
         {
             var user = await _context.Users.FirstOrDefaultAsync(u => u.Email == email);
+
+            if (user == null)
+            {
+                return BadRequest("Bu email ile kayıtlı kimse yok.");
+            }
+
+            user.Role = "Admin";
+
+            await _context.SaveChangesAsync();
+
+            return Ok($"Tebrikler! {user.Name} artık bir ADMIN.");
+        }
+
+        [HttpPost("Login")]
+        // Değişiklik Burası: Parametreleri tek tek değil, sınıf olarak ve [FromBody] ile alıyoruz
+        public async Task<ActionResult<string>> Login([FromBody] LoginRequest request)
+        {
+            // request.Email ve request.Password olarak kullanıyoruz
+            var user = await _context.Users.FirstOrDefaultAsync(u => u.Email == request.Email);
+
             if (user == null) { return BadRequest("Kullanıcı yok"); }
-            if (user.PasswordHash != password) { return BadRequest("şifre yanliş"); }
+
+            if (user.PasswordHash != request.Password) { return BadRequest("şifre yanliş"); }
+
             string token = CreateToken(user);
-            return Ok(token);
+            return Ok(new { token = token }); // Frontend response.data.token beklediği için JSON formatında dönmek daha garanti
         }
 
         private string CreateToken(User user)
@@ -57,7 +79,8 @@ namespace BazaarApi.Controllers
             List<Claim> claims = new List<Claim>()
             {
                 new Claim(ClaimTypes.Name,user.Name),
-                new Claim(ClaimTypes.Email,user.Email)
+                new Claim(ClaimTypes.Email,user.Email),
+                new Claim(ClaimTypes.Role,user.Role)
             };
             var key = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(_configuration.GetSection("AppSettings:Token").Value));
             var creds = new SigningCredentials(key, SecurityAlgorithms.HmacSha512Signature);
@@ -78,6 +101,11 @@ namespace BazaarApi.Controllers
         {
             var username = User.Identity?.Name;
             return Ok($"Tebrikler {username}! Bu mesajı sadece giriş yapmış kişiler görebilir.");
+        }
+        public class LoginRequest
+        {
+            public string Email { get; set; }
+            public string Password { get; set; }
         }
     }
 }
